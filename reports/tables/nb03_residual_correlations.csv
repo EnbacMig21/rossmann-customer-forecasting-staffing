@@ -1,0 +1,9 @@
+﻿,Ridge (24D),KNN_K15 (LDA 6D),MLP (PCA 7D),RandomForest (24D)
+Store_Train_Mean_Customers,0.4844,-0.126,-0.0109,-0.1134
+Customers_Lag_14,0.5013,-0.1372,0.0033,-0.1144
+Customers_Lag_28,0.4831,-0.1766,-0.0119,-0.1592
+Promo,0.0467,0.0395,0.1649,0.0598
+DayOfWeek,-0.0231,0.0297,0.0382,0.0085
+IsWeekend,-0.0142,0.0727,0.0687,0.0282
+StoreType_b,0.0407,-0.1668,-0.0135,-0.1855
+LogCompetitionDistance,-0.0897,-0.0473,-0.1036,-0.013
