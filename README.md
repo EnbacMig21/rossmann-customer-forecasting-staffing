@@ -54,18 +54,10 @@ Mỗi thư mục đều có file `README.md` riêng hướng dẫn chi tiết n�
 - [`notebooks/`](./notebooks/README.md): Chứa 5 notebook thực nghiệm đánh số từ `01` đến `05` cho toàn bộ quy trình từ làm sạch đến xếp lịch 80 cửa hàng.
 - [`reports/`](./reports/README.md): Trình bày đầy đủ câu chuyện dữ liệu kèm 16 biểu đồ PNG (`figures/`), 13 bảng kết quả CSV (`tables/`), báo cáo tiểu luận 50+ trang (`NguyenVanBinh_32_report.pdf`) và slide thuyết trình (`NguyenVanBinh_32_slides.pdf`).
 
-### Hướng dẫn chạy lại thực nghiệm
-Cài đặt các thư viện cần thiết:
-```bash
-pip install -r requirements.txt
-```
-
-Chạy lần lượt các notebook từ `01` đến `05` trong thư mục `notebooks/` (các tập `data/train/` và `data/test/` đã được chuẩn bị sẵn nên có thể chạy trực tiếp từ notebook `02` đến `05`, hoặc tải thêm `train.csv` từ Kaggle Rossmann Store Sales đặt vào `data/data_nguon/` để chạy từ notebook `01`).
-
 ### Công nghệ sử dụng
 - Python 3.12+, Jupyter Notebook
 - NumPy, Pandas, SciPy, Scikit-learn
-- Matplotlib, Seaborn
+- Matplotlib
 
 ## Lời kết
 Dự án này là bài tập lớn học phần Học máy (MAT3533) do em cùng nhóm sinh viên Khoa Toán – Cơ – Tin học, Trường Đại học Khoa học Tự nhiên – ĐHQGHN thực hiện dưới sự hướng dẫn của thầy Cao Văn Chung.
